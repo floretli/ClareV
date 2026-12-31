@@ -33,7 +33,7 @@ def generate_bags():
     pos_file_list, pos_smp_list = read_filelist_from_dir(repertoire_data_dir_pos, format = ".tsv", suffix=".tsv")
     neg_file_list, neg_smp_list = read_filelist_from_dir(repertoire_data_dir_neg, format = ".tsv", suffix=".tsv")
     
-    smp_labels = np.array([0] * len(pos_smp_list) + [1] * len(neg_smp_list))
+    smp_labels = np.array([0] * len(neg_smp_list) + [1] * len(pos_smp_list))
     smp_list = neg_smp_list + pos_smp_list 
     file_list = neg_file_list + pos_file_list
 
